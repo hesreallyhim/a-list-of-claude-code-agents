@@ -38,6 +38,9 @@ A _slightly_ similar repository 😉 to the present one with a growing list of a
 [`Claude Code Subagents Collection`](https://github.com/wshobson/agents?tab=re) by [Seth Hobson](https://github.com/wshobson).
 A pretty impressive resource with _dozens_ of awesome-looking agents that I haven't even had time to explore yet, but clearly this gentleman has put a lot of work into this feature that's been out for one freaking day at the time of writing!
 
+[`AutoCompany`](https://github.com/lunacompsia-oss/autocompany) by [Lunacompsia](https://github.com/lunacompsia-oss)
+An autonomous AI company framework with 14 expert agents modeled on real business leaders (Bezos, DHH, Munger, Don Norman, etc.) and 35 specialized skills covering the full business lifecycle. Features built-in team orchestration for product evaluation, development, launch, and pricing workflows. Each agent has a distinct decision-making persona with domain expertise.
+
 ## Contributing
 
 See notice at top - I'm happy to share any resources that are not obviously malicious - so feel free to just submit a PR against the README and make sure it fits the format. This repo is "passively" maintained, let's say, which is why I've "relinquished" the "awesome"-title to someone who has the capacity for active maintainance.
