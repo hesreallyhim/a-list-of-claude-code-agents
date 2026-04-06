@@ -38,6 +38,9 @@ A _slightly_ similar repository 😉 to the present one with a growing list of a
 [`Claude Code Subagents Collection`](https://github.com/wshobson/agents?tab=re) by [Seth Hobson](https://github.com/wshobson).
 A pretty impressive resource with _dozens_ of awesome-looking agents that I haven't even had time to explore yet, but clearly this gentleman has put a lot of work into this feature that's been out for one freaking day at the time of writing!
 
+[`49 AI Agent System Prompts`](https://github.com/milkomida77/guardian-agent-prompts) by [milkomida77](https://github.com/milkomida77)
+49 production-tested system prompts extracted from a 57-agent AI system running 24/7 for 6 months. Covers orchestration, trading, security auditing, OSINT, code architecture, business automation, and multi-agent coordination. Each prompt includes anti-hallucination rules, quality gates, task delegation protocols, and inter-agent communication patterns. Free orchestrator sample included.
+
 ## Contributing
 
 See notice at top - I'm happy to share any resources that are not obviously malicious - so feel free to just submit a PR against the README and make sure it fits the format. This repo is "passively" maintained, let's say, which is why I've "relinquished" the "awesome"-title to someone who has the capacity for active maintainance.
