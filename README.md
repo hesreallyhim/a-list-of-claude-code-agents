@@ -24,13 +24,16 @@ TypeScript expert focused on writing "inevitable code" - code where every design
 [`ui-engineer`](./agents/ui-engineer.md) by [TheCookingSenpai](https://github.com/tcsenpai)  
 Frontend specialist in modern JavaScript/TypeScript frameworks, responsive design, and component-driven architecture. Creates clean, accessible, and performant UI components that integrate seamlessly with any backend system.
 
+[`qa-orchestra`](https://github.com/Anasss/qa-orchestra) by [Anass Rachid](https://github.com/Anasss)  
+10 coordinated QA agents that chain the full QA lifecycle: diff analysis, AC compliance checking, test scenario design, browser validation, automation code generation, and bug reporting. Stack-agnostic — works with any web app. Uses native Claude Code subagent format with output chaining via files.
+
 ### Agent Frameworks
 
 [`Code By Agents`](https://github.com/baryhuang/code-by-agents) by [Bary Huange](https://github.com/baryhuang)  
 An orchestration framework for designing and coordinating Claude Code agents, with a very clean interface, and sophisticated orchestration logic. (I think this might possibly involve a hand-rolled agent framework, given the committerdates, so that's pretty amazing.)
 
 [`awesome-claude-agents`](https://github.com/rahulvrane/awesome-claude-agents) by [Rahul Rane](https://github.com/rahulvrane)
-A _slightly_ similar repository 😉 to the present one with a growing list of awesome agents for Claude Code.
+A _slightly_ similar repository ðŸ˜‰ to the present one with a growing list of awesome agents for Claude Code.
 
 [`EquilateralAgents Open Core`](https://github.com/Equilateral-AI/equilateral-agents-open-core) by [HappyHippo.ai](https://github.com/Equilateral-AI)
 22 self-learning AI agents with memory and community standards contribution. Features agent memory (tracks last 100 executions), pattern recognition, and workflow optimization for security, quality, deployment, and compliance.
