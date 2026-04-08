@@ -15,6 +15,9 @@ Expert Python backend developer proficient in modern tools like uv, specializing
 [`react-coder`](https://github.com/giselles-ai/giselle/blob/main/.claude/agents/react-coder.md) by [toyamarinyon](https://github.com/toyamarinyon)  
 Expert React developer specializing in creating simple, maintainable components following the 'less is more' philosophy. Focuses on React 19 patterns, minimal useEffect usage, and components that feel obvious and inevitable.
 
+[`senior-engineer`](./agents/senior-engineer.md) by [shohu](https://github.com/shohu)  
+Peer-level senior engineering collaborator who thinks alongside you rather than reviewing after the fact. Challenges assumptions, proposes alternatives, and gives a clear opinion on architecture trade-offs, debugging hypotheses, and AI/LLM integration strategy.
+
 [`senior-code-reviewer`](./agents/senior-code-reviewer.md) by [TheCookingSenpai](https://github.com/tcsenpai)  
 Fullstack code reviewer with 15+ years of experience analyzing code for security vulnerabilities, performance bottlenecks, and architectural decisions. Provides comprehensive reviews with actionable feedback prioritized by severity.
 
