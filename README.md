@@ -24,6 +24,10 @@ TypeScript expert focused on writing "inevitable code" - code where every design
 [`ui-engineer`](./agents/ui-engineer.md) by [TheCookingSenpai](https://github.com/tcsenpai)  
 Frontend specialist in modern JavaScript/TypeScript frameworks, responsive design, and component-driven architecture. Creates clean, accessible, and performant UI components that integrate seamlessly with any backend system.
 
+
+[`investment-analysis-agent`](https://github.com/tellmefrankie/ai-investment-skills) by [tellmefrankie](https://github.com/tellmefrankie)  
+6 Claude Code skills for real-money portfolio management. Options flow analyzer that detected XLI P/C 5.32 institutional hedge signal live. Includes stop-loss automation, daily 9-wave briefing, news sentiment engine, price monitor alerts, and EV cost calculator. Each skill has SKILL.md with TypeScript source.
+
 ### Agent Frameworks
 
 [`Code By Agents`](https://github.com/baryhuang/code-by-agents) by [Bary Huange](https://github.com/baryhuang)  
