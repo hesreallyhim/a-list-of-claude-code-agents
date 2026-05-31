@@ -18,6 +18,9 @@ Expert React developer specializing in creating simple, maintainable components 
 [`senior-code-reviewer`](./agents/senior-code-reviewer.md) by [TheCookingSenpai](https://github.com/tcsenpai)  
 Fullstack code reviewer with 15+ years of experience analyzing code for security vulnerabilities, performance bottlenecks, and architectural decisions. Provides comprehensive reviews with actionable feedback prioritized by severity.
 
+[`shipping-coach`](https://github.com/allcanprophesy-ops/claude-code-shipping-coach) by [allcanprophesy-ops](https://github.com/allcanprophesy-ops)  
+A pre-merge check that runs an opinionated ~90-second checklist over your diff — debug residue, hardcoded secrets, broken types, tracked junk, missing migration rollbacks — and reports blockers with file:line evidence without autofixing. MIT.
+
 [`ts-coder`](https://github.com/giselles-ai/giselle/blob/main/.claude/agents/ts-coder.md) by [toyamarinyon](https://github.com/toyamarinyon)  
 TypeScript expert focused on writing "inevitable code" - code where every design choice feels like the only sensible option. Emphasizes cognitive effortlessness, simplicity over cleverness, and making the right solution feel obvious. [Read the story behind this agent](https://giselles.ai/blog/claude-code-subagents-inevitable-code).
 
