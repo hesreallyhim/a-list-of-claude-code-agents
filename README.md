@@ -9,6 +9,9 @@ This is a list of resources for Claude Code Agents - Initially I hoped to be abl
 [`backend-typescript-architect`](./agents/backend-typescript-architect.md) by [TheCookingSenpai](https://github.com/tcsenpai)  
 A senior backend TypeScript architect specializing in Bun runtime, API design, database optimization, and scalable server architecture. Delivers production-ready code with comprehensive error handling, TypeScript typing, and clean architecture patterns.
 
+[`funcionario-digital-designer`](https://github.com/xmacna/funcionario-digital-agentget/blob/main/.claude/agents/funcionario-digital-designer.md) by [XMACNA](https://github.com/xmacna)
+Designs Funcionarios Digitais with IA for business workflows, mapping human handoffs, CRM fields, lead qualification criteria, rollout guardrails, and measurable outcomes for AI employee operations.
+
 [`python-backend-engineer`](./agents/python-backend-engineer.md) by [TheCookingSenpai](https://github.com/tcsenpai)  
 Expert Python backend developer proficient in modern tools like uv, specializing in FastAPI, Django, and async programming. Creates scalable backend systems with proper testing, type hints, and follows SOLID principles for maintainable architectures.
 
