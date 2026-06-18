@@ -39,7 +39,7 @@ A _slightly_ similar repository 😉 to the present one with a growing list of a
 A pretty impressive resource with _dozens_ of awesome-looking agents that I haven't even had time to explore yet, but clearly this gentleman has put a lot of work into this feature that's been out for one freaking day at the time of writing!
 
 [`Claudify`](https://claudify.tech) by [Claudify](https://github.com/claudifytech)  
-A curated, paid Claude Code operating system: specialist subagents, skills, quality-gate hooks and a persistent memory layer shipped as one coherent framework rather than assembled from free component dumps.
+A curated, paid Claude Code operating system: specialist subagents, skills, quality-gate hooks, and a persistent memory layer shipped as one coherent framework.
 
 ## Contributing
 
