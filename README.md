@@ -38,6 +38,9 @@ A _slightly_ similar repository 😉 to the present one with a growing list of a
 [`Claude Code Subagents Collection`](https://github.com/wshobson/agents?tab=re) by [Seth Hobson](https://github.com/wshobson).
 A pretty impressive resource with _dozens_ of awesome-looking agents that I haven't even had time to explore yet, but clearly this gentleman has put a lot of work into this feature that's been out for one freaking day at the time of writing!
 
+[`Shipmates`](https://github.com/saman-mb/shipmates) by [saman-mb](https://github.com/saman-mb)
+A crew of 11 domain-neutral Claude Code sub-agents plus 9 slash-command workflows. Its `/ship-issue` command takes a GitHub issue from open to a reviewed, CI-green pull request on its own, using a board of specialist sub-agents behind objective gates — an isolated git worktree, a mandatory green-CI check, and a fresh reviewer that never grades its own work.
+
 ## Contributing
 
 See notice at top - I'm happy to share any resources that are not obviously malicious - so feel free to just submit a PR against the README and make sure it fits the format. This repo is "passively" maintained, let's say, which is why I've "relinquished" the "awesome"-title to someone who has the capacity for active maintainance.
