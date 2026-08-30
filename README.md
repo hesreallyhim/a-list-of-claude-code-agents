@@ -24,6 +24,9 @@ TypeScript expert focused on writing "inevitable code" - code where every design
 [`ui-engineer`](./agents/ui-engineer.md) by [TheCookingSenpai](https://github.com/tcsenpai)  
 Frontend specialist in modern JavaScript/TypeScript frameworks, responsive design, and component-driven architecture. Creates clean, accessible, and performant UI components that integrate seamlessly with any backend system.
 
+[`python-coder`](https://github.com/martin-theodorus-23/sidekick-agents/blob/master/agents/python-coder.md) by [martin-theodorus-23](https://github.com/martin-theodorus-23)  
+Writes, reviews, debugs, and refactors Python, matching a project's existing conventions rather than imposing new ones. Free sample from the [Sidekick Agents](https://github.com/martin-theodorus-23/sidekick-agents) pack (8 agents total: coding, docs, SQL, QA, UI/UX, research, todos, test data).
+
 ### Agent Frameworks
 
 [`Code By Agents`](https://github.com/baryhuang/code-by-agents) by [Bary Huange](https://github.com/baryhuang)  
